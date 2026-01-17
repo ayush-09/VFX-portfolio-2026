@@ -1,0 +1,685 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <!--=============== basic  ===============-->
+        <meta charset="UTF-8">
+        <title>TUTORIALS from Andrea Geremia - VFX Artist</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="robots" content="index, follow"/>
+        <meta name="title" content="Tutorials for Nuke Artists from Andrea Geremia">
+        <meta name="keywords" content="tutorial, nuke, convolution matrix, animation, python, autolabel, tcl, PySide, QtPy, PySide2, mocha, curves, the foundry"/>
+        <meta name="description" content="Tutorials for Nuke Artists"/>
+		<meta property="og:image" content="http://www.andreageremia.it/images/tutorial/tutorial.jpg" />
+        <!--=============== css  ===============-->	
+        <link rel="image_src" href="http://www.andreageremia.it/images/tutorial/tutorial.jpg" / >
+        <link type="text/css" rel="stylesheet" href="css/reset.css">
+        <link type="text/css" rel="stylesheet" href="css/plugins.css">
+        <link type="text/css" rel="stylesheet" href="css/style.css">
+        <link type="text/css" rel="stylesheet" href="css/yourstyle.css">
+        <!--=============== favicons ===============-->
+        <link rel="shortcut icon" href="images/favicon.ico">
+    </head>
+    <body>
+        <!--Loader  -->
+        <div class="loader"><i class="fa fa-refresh fa-spin"></i></div>
+        <!--LOader end  -->
+        <!--================= main start ================-->
+        <div id="main">
+            <!--=============== header ===============-->	
+            <header>
+                <!-- Header inner  -->
+                <div class="header-inner">
+                    <!-- Logo  -->
+                    <div class="logo-holder">
+                        <a href="index.html"><img src="images/logo.png" alt=""></a>
+                    </div>
+                    <!--Logo end  -->
+                    <!--Navigation  -->
+                    <div class="nav-button-holder">
+                        <div class="nav-button vis-m"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="show-share isShare">Share</div>
+                    <div class="nav-holder">
+                        <nav>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="portfolio.html#showreel">Showreel</a></li>
+                                <li><a href="portfolio.html#portfolio">Portfolio</a>
+	                                <ul>
+		                                	<li>
+	                                        	<a href="portfolio.html#portfolio">All Works</a>
+	                                        </li>
+	                                        <li>
+	                                        	<a href="gizmo.html">Gizmo for Nuke</a>
+	                                        </li>
+	                                        <li>
+	                                        	<a href="scripting.html">Scripting for Maya</a>
+	                                        </li>
+	                                </ul>
+                                </li>
+                                <li><a href="tutorial.html" class="act-link">Tutorial & Python </a></li>
+                                <li><a href="teaching.html">Teaching</a></li>
+                                <li><a href="about.html">About </a></li>
+                                <li><a href="about.html#cv">CV </a></li>
+                                <li><a href="about.html#contact">Contact</a></li>
+                                <!--
+                                <li>
+                                    <a>Pages</a>
+                                    <ul>
+                                        <li>
+                                            <a>Home</a>
+                                            <ul>
+                                                <li><a href="index.html">Slider</a></li>
+                                                <li><a href="index2.html">Slideshow</a></li>
+                                                <li><a href="index3.html">Multi Slider</a></li>
+                                                <li><a href="index4.html">Video</a></li>
+                                                <li><a href="index5.html">horizontal</a></li>
+                                                <li><a href="index6.html">Image</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="aboutme.html">About me</a></li>
+                                        <li><a href="blog-single.html">Blog single</a></li>
+                                        <li><a href="contact2.html">Contact 2</a></li>
+                                        <li>
+                                            <a>Portfolio</a>
+                                            <ul>
+                                                <li><a href="portfolio.html">horizontal</a></li>
+                                                <li><a href="portfolio2.html">Masonry</a></li>
+                                                <li><a href="portfolio3.html">Grid 3</a></li>
+                                                <li><a href="portfolio4.html">Grid 4</a></li>
+                                            </ul>
+                                        </li>
+                                        <li>
+                                            <a>Portfolio single</a>
+                                            <ul>
+                                                <li><a href="portfolio-single.html">Style 1</a></li>
+                                                <li><a href="portfolio-single2.html">Style 2</a></li>
+                                                <li><a href="portfolio-single3.html">Style 3</a></li>
+                                                <li><a href="portfolio-single4.html">Style 4</a></li>
+                                                <li><a href="portfolio-single5.html">Style 5</a></li>
+                                                <li><a href="portfolio-single6.html">Style 6</a></li>
+                                                <li><a href="portfolio-single7.html">Style 7</a></li>
+                                                <li><a href="portfolio-single8.html">Style 8</a></li>
+                                                <li><a href="portfolio-single9.html">Style 9</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="404.html">404</a></li>
+                                    </ul>
+                                </li>
+                                -->
+                            </ul>
+                        </nav>
+                    </div>
+                    <!--navigation end -->
+                </div>
+                <!--Header inner end  -->	
+            </header>
+            <!--header end -->
+            <!--=============== wrapper ===============-->
+            <div id="wrapper">
+                <!--=============== content-holder ===============-->
+                <div class="content-holder elem scale-bg2 transition3" >
+                    <div class="fixed-title"><span>Tutorial</span></div>
+                    <!--=============== content  ===============-->  
+                    <div class="content">
+                  	
+                        <div class="sections-bg"></div>
+                        <!--section    -->
+                        <section id="sec1">
+                            <div class="container column-container">
+                                <!--================= articles   ================-->
+                                <div class="row">
+                                    <div class="col-md-7">
+                                       <!-- 1 -->
+                                        <article>
+	                                        <h2> Tutorials for Nuke </h2>
+	                                        <br/>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_matrix.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/matrix/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Convolution Matrix</h3>
+                                                <p>
+                                                    In image processing, a kernel, convolution matrix, or mask is a small matrix. It is used for blurring, sharpening, embossing, edge detection, and more. This is accomplished by doing a convolution between a kernel and an image. Convolution is the treatment of a matrix by another one which is called “kernel”.
+                                                </p>
+                                                <a href="tutorial_matrix.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_matrix_transform.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/transform_matrix/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Transform Matrix 2D</h3>
+                                                <p>
+                                                    We can have various types of transformations such as translation, scaling up or down, rotation, shearing, etc. When a transformation takes place on a 2D plane, it is called 2D transformation.
+                                                </p>
+                                                <a href="tutorial_matrix_transform.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_python_tcl.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/python/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Python and TCL: Tips and Tricks for Nuke</h3>
+                                                <p>
+                                                    Helpful Python and TCL snippets to use inside The Foundry Nuke. This is a collections of tricks founded on the web
+                                                </p>
+                                                <a href="tutorial_python_tcl.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                         <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_particles_collection.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/particles/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Particles Collection for Nuke</h3>
+                                                <p>
+                                                    A collection of templates and tutorial for the Particles in Nuke<br/>
+                                                </p>
+                                                <a href="tutorial_particles_collection.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_free_files.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/helicopter/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Free VFX Practice Material -  CG Render & Nuke Script</h3>
+                                                <p>
+                                                    You can download a complete project in FullHD for free that you can use in your tests and tutorial<br/>
+                                                </p>
+                                                <a href="tutorial_free_files.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_speedyscript.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/speedy_script/speedy_script01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Speedy Script</h3>
+                                                <p>
+                                                    Free panel for The Foundry’s Nuke that improves the import/export of the scripts, or parts of them, using Groups
+                                                </p>
+                                                <a href="tutorial_speedyscript.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>-->
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_color_panel.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/color_panel/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Color Panel for Nuke: done with PySide2 & QtPy</h3>
+                                                <p>
+                                                    Customize the color of nodes, backdrops and StickyNotes in Nuke.<br/>
+                                                    Same Panel is done in two different versions: QtPy and PySide
+                                                </p>
+                                                <a href="tutorial_color_panel.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_invert_stmap.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/invert_stmap/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Lens Distortion - STMap INVERT</h3>
+                                                <p>
+                                                    Get the inverse operation of an UVMap/STMap used for Lens Distortion
+                                                </p>
+                                                <a href="tutorial_invert_stmap.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_timeoffset.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/timeoffset/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>TimeOffset Keyframes and Lifetime</h3>
+                                                <p>
+                                                    TimeOffset all the Keyframes, Lifetime, Rotopaint and Shapes in your nodes
+                                                </p>
+                                                <a href="tutorial_timeoffset.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="http://www.nukepedia.com/python/nodegraph/roto-to-rotopaint" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/roto_to_rotopaint/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Convert Roto to Rotopaint</h3>
+                                                <p>
+                                                    Convert Roto nodes into RotoPaint, saving all the shapes and curves
+                                                </p>
+                                                <a href="http://www.nukepedia.com/python/nodegraph/roto-to-rotopaint" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_panel_qtpy.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/qtpy/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Custom Panel in QtPy for Nuke</h3>
+                                                <p>
+                                                    Create your Panel with Python and QtPy in Nuke, from the design to the integration inside Nuke. (special thanks to Ernest Dios)
+                                                </p>
+                                                <a href="tutorial_panel_qtpy.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_expression_node.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/expression/expression_node_wallpaper.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Expression Node Collection</h3>
+                                                <p>
+                                                    My personal collection of tools with the Expression Node
+                                                </p>
+                                                <a href="tutorial_expression_node.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_3dobject.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/3d_object/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>3D Object</h3>
+                                                <p>
+                                                    My personal 3D Object category with some mesh with UV and Extra Tool
+                                                </p>
+                                                <a href="tutorial_3dobject.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_clock.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/clock/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Clock</h3>
+                                                <p>
+                                                    Example of a real clock in Nuke
+                                                </p>
+                                                <a href="tutorial_clock.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_uvrender.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/uvrender/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>UVRender</h3>
+                                                <p>
+                                                    Gizmo to improve and speed up your work with 3D space and UVs in Nuke
+                                                </p>
+                                                <a href="tutorial_uvrender.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_tractor.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/tractor/09.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Tractor and Nuke</h3>
+                                                <p>
+                                                    Tractor is a solution for network rendering created by Pixar. With this solution you can monitor your render directly in Nuke. Special thanks to Marco Curado
+                                                </p>
+                                                <a href="tutorial_tractor.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_mocha_frame_range.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/mocha_frame_range/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Mocha Pro - extend Frame Range</h3>
+                                                <p>
+                                                    Extend the Frame Range and adjust keyframes
+                                                </p>
+                                                <a href="tutorial_mocha_frame_range.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_nuke10_nuke11.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/nuke10_nuke11/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Differences between Nuke10 and Nuke11 for Artists</h3>
+                                                <p>
+                                                    I would like to collect some differences I noticed between Nuke 10 and Nuke 11.
+                                                </p>
+                                                <a href="tutorial_nuke10_nuke11.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                                                                <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_html_with_nuke.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/html/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>HTML with Nuke</h3>
+                                                <p>
+                                                    HTML language you can use to modify Label in the Nodes.
+                                                </p>
+                                                <a href="tutorial_html_with_nuke.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_edge_rim_light.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/edge_rim_light/silhouette.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Create a quick 2D Rim Light in Nuke</h3>
+                                                <p>
+                                                    Create quickly a rim light from the matte. Done with Matrix node.
+                                                </p>
+                                                <a href="tutorial_edge_rim_light.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_vector_blur.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/vector_blur/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Vector Blur: OLD vs NEW</h3>
+                                                <p>
+                                                    Some pros and cons of the Vector Blur nodes in Nuke 9 vs Nuke 10
+                                                </p>
+                                                <a href="tutorial_vector_blur.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                       <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_animation_nuke.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/animation/animation_curve.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Animation and Curves for Nuke</h3>
+                                                <p>
+                                                    Modify the Animation and the Curves in Nuke. For example change the range of a curve, increase o reduce a percentage to the curve, smooth a curve, and so on
+                                                </p>
+                                                <a href="tutorial_animation_nuke.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                        <!--================= article  ================-->
+                                        <article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a href="tutorial_label_autolabel.html" >
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/autolabel/bg.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <h3>Label and Autolabel for Nuke</h3>
+                                                <p>
+                                                    In this tutorial you will learn how to set the Label and Autolabel in Nuke with Python.
+                                                </p>
+                                                <a href="tutorial_label_autolabel.html" class="ajax btn"><span>read more </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+									<!--================= article  ================-->
+									<article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a class="popup-vimeo" href="https://vimeo.com/227128119">
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/color_picker_ID/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <a class="popup-vimeo" href="https://vimeo.com/227128119"><h3>Matte from ID pass</h3></a>
+                                                <p>
+                                                    Use this Gizmo in Nuke to create a matte from an ID pass, without the Cryptomatte. 
+                                                </p>
+                                                <a href="http://www.nukepedia.com/gizmos/image/colorpickerid" class="ajax btn" target="_blank"><span>Download Gizmo </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                    <!--================= article  ================-->
+									<article>
+                                            <div class="blog-media">
+                                                <div class="box-item">
+                                                    <a class="popup-vimeo" href="https://vimeo.com/226937474">
+                                                    <span class="overlay"></span>
+                                                    <img src="images/tutorial/coverage_pass/01.jpg"  alt="" class="respimg">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="blog-text">
+                                                <a class="popup-vimeo" href="https://vimeo.com/226937474"><h3>Coverage Pass</h3></a>
+                                                <p>
+                                                    Tutorial for Nuke and Maya: how to create the Coverage Pass with the render engines Arnold and RenderMan. 
+                                                </p>
+                                                <a href="http://www.nukepedia.com/gizmos/channel/coveragepass" class="ajax btn" target="_blank"><span>Download Gizmo </span> <i class="fa fa-long-arrow-right"></i></a>
+                                            </div>
+                                        </article>
+                                    <!--================= article  ================-->
+                                    </div>
+                                    <!--================= sidebar  ================-->
+                                    <div class="col-md-4">
+                                        <div class="sidebar">
+
+                                            <div class="widget">
+                                                <h3>See also</h3>
+                                                <ul class="widget-posts">
+                                                    <li class="clearfix">
+                                                        <a href="gizmo.html"  class="widget-posts-img"><img src="images/icon/nuke.png" class="respimg" alt=""></a>
+                                                        <div class="widget-posts-descr">
+                                                            <a href="gizmo.html" title="">Gizmo for Nuke</a>
+                                                            <span class="widget-posts-date"> Download Gizmos </span> 
+                                                        </div>
+                                                    </li>
+                                                    <li class="clearfix">
+                                                        <a href="portfolio.html#showreel"  class="widget-posts-img"><img src="images/icon/reel.png" class="respimg" alt=""></a>
+                                                        <div class="widget-posts-descr">
+                                                            <a href="portfolio.html#showreel" title=""> Showreel</a>
+                                                            <span class="widget-posts-date"> Watch my latest Reel </span> 
+                                                        </div>
+                                                    </li>
+                                                    <li class="clearfix">
+                                                        <a href="portfolio.html#portfolio"  class="widget-posts-img"><img src="images/icon/portfolio.png" class="respimg" alt=""></a>
+                                                        <div class="widget-posts-descr">
+                                                            <a href="portfolio.html#portfolio" title="">Portfolio</a>
+                                                            <span class="widget-posts-date"> See all my projects </span>
+                                                        </div>
+                                                    </li>
+                                                    <li class="clearfix">
+                                                        <a href="about.html#cv"  class="widget-posts-img"><img src="images/icon/cv.png" class="respimg" alt=""></a>
+                                                        <div class="widget-posts-descr">
+                                                            <a href="about.html#cv" title="">CV</a>
+                                                            <span class="widget-posts-date"> Take a look at my CV </span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+                                    <!-- end sidebar -->
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!-- Content end  -->  
+                    <!-- Share container  -->    
+                    <div class="share-container  isShare"  data-share="['facebook','twitter','pinterest','googleplus','linkedin','email']"></div>
+                </div>
+                <!-- content holder end -->
+            </div>
+            <!-- wrapper end -->
+            <div class="left-decor"></div>
+            <div class="right-decor"></div>
+             <!--=============== Footer ===============-->
+            <footer>
+                <div class="policy-box">
+                    <span>Andrea Geremia </span> 
+                    <ul>
+                        <li>&nbsp VFX Artist - &nbsp</li>
+                        <li>Cinema & Media Engineer</li>
+                    </ul>
+                    <ul>
+                        <li style="text-transform: lowercase;">&nbsp andrea.geremia89@gmail.com</li>
+                    </ul>
+                    <ul>               
+                        <li>&nbsp +39 339 60 20 474</a></li>
+                    </ul>
+                </div>
+                <!-- footer social -->
+                
+                <div class="footer-social">
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/andreageremia" target="_blank" ><i class="fa fa-linkedin"></i></a></li>
+                        <li><a href="http://www.imdb.com/name/nm9364107/" target="_blank" ><i class="fa fa-imdb"></i></a></li>
+                        <li><a href="https://vimeo.com/andreageremia" target="_blank" ><i class="fa fa-vimeo"></i></a></li>
+                        <li><a href="https://www.youtube.com/playlist?list=PLuipHdN5godd2cJA5XEfjNf00nKvg5JEP" target="_blank" ><i class="fa fa-youtube"></i></a></li>
+                        <li><a href="skype:andrea.geremia89?chat" target="_blank"><i class="fa fa-skype"></i></a></li>
+                        <li><a href="http://www.facebook.com/andrea.geremia.9" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                        <!--
+                        <li><a href="#" target="_blank" ><i class="fa fa-instagram"></i></a></li>
+                        <li><a href="#" target="_blank" ><i class="fa fa-pinterest"></i></a></li>
+                        <li><a href="#" target="_blank" ><i class="fa fa-tumblr"></i></a></li>
+                        -->
+                    </ul>
+                </div>
+                <!-- footer social end -->
+                <div class="to-top"><i class="fa fa-angle-up"></i></div>
+            </footer>
+            <!-- footer end -->
+        </div>
+        <!-- Main end -->
+        <!--=============== scripts  ===============-->
+        <script type="text/javascript" src="js/jquery.min.js"></script>
+        <script type="text/javascript" src="js/plugins.js"></script>
+        <script type="text/javascript" src="js/scripts.js"></script>
+    </body>
+</html>

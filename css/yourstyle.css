@@ -1,0 +1,11 @@
+/* Fix for about.html scrolling */
+.content.full-height {
+    height: 100%;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+.custom-inner {
+    padding-bottom: 50px;
+    /* Ensure content isn't cut off */
+}
